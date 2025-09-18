@@ -1,4 +1,4 @@
-package com.amit.composeplayground.ui.theme
+package com.example.composeplayground.ui.theme
 
 import android.app.Activity
 import android.os.Build
